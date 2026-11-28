@@ -1,6 +1,6 @@
 ### Hallo, ich bin quasipapa
 
-Seit über 30 Jahren arbeite ich an der Schnittstelle von Business und IT, in verschiedenen Branchen, in Führungs- und Fachrollen. Heute bin ich in der Versicherungsbranche als Product Owner, Business Architect und Business Analyst tätig.
+Seit über 35 Jahren arbeite ich an der Schnittstelle von Business und IT, in verschiedenen Branchen, in Führungs- und Fachrollen. Heute bin ich in der Versicherungsbranche als Product Owner, Business Architect und Business Analyst tätig.
 
 - Mein Hauptjob:
 
@@ -21,7 +21,7 @@ Gute IT-Lösungen im Team zu entwickeln ist ein bisschen wie Musizieren im Orche
 
 Gerade bekommt dieses Orchester neue Mitspieler. KI-Agenten nehmen ihren Platz zwischen den Musikern ein. Wie bei jedem neuen Teammitglied muss man sie erst kennenlernen.
 
-Welches Instrument Agenten spielen können und wie die Partitur aussehen muss, damit das Zusammenspiel klappt, das will ich herausfinden. So stolpern wir nicht unvorbereitet in diesen Wandel. Dafür probiere ich zwei Besetzungen aus:
+Welches Instrument Agenten spielen können und wie die Partitur aussehen muss, damit das Zusammenspiel klappt, das will ich herausfinden. Dafür probiere ich zwei Besetzungen aus:
 
 - **[corvia](https://github.com/corvia-lab/corvia)**, das volle Orchester: Business und IT teilen sich die Arbeit wie gewohnt, Agenten spielen als Teammitglieder mit. corvia sammelt, verknüpft und pflegt Metadaten und soll als Vorbild für größere Vorhaben dienen.
 - **[YouTube Playlist Player](https://github.com/quasipapa/youtube-player)**, die kleine Besetzung: Die inhaltliche Idee kommt von einem Menschen, Agenten machen daraus ein funktionsfähiges WordPress-Plugin, auch ohne tiefes IT-Wissen und ohne Spezialkenntnisse zu WordPress.
@@ -34,7 +34,9 @@ Ich bin überzeugt davon, dass sich die Zusammenarbeit zwischen Business und IT 
 - welche Herausforderungen das bedeutet
 - last but not least: wie wir die Menschen, mit denen wir zusammenarbeiten, bei dem Change mitnehmen können
 
-Ein Grundsatz steht dabei fest: **AI proposes, people decide.**
+Wandel gelingt besser, wenn man ihn aktiv gestaltet und nicht überrascht wird. Das setzt voraus, dass man sich darauf vorbereitet. Die Projekte hier sind ein Baustein dieser Vorbereitung - für mich, aber vielleicht auch für andere.
+
+Ein Grundsatz steht für mich dabei fest: **AI proposes, people decide.**
 
 ---
 
