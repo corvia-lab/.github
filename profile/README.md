@@ -6,4 +6,4 @@ corvia is a research, exploration and experimentation project. It looks at how B
 
 Guiding principle: **AI proposes, people decide.**
 
-Maintained by [quasipapa](https://github.com/quasipapa) and [Gunther Popp](https://guntherpopp.de) as a private, non-commercial project.
+Maintained by [quasipapa](https://github.com/quasipapa) and Gunther Popp ([GitHub](https://github.com/Horvendile1), [Website](https://guntherpopp.de)) as a non-commercial project.
